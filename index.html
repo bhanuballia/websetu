@@ -1,0 +1,301 @@
+<!-- C:\Users\User\Desktop\websetu\index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebSetu AI — Professional AI Website Builder</title>
+  <meta name="description" content="WebSetu AI builds professional, responsive websites from a prompt. Generate, edit the frontend, and export production-ready code." />
+  <meta name="theme-color" content="#3a5bff" />
+  <meta property="og:title" content="WebSetu AI — Professional AI Website Builder" />
+  <meta property="og:description" content="Generate professional websites with AI. Edit the frontend live and export clean code." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WebSetu AI" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:," />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "WebSetu AI",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web",
+    "description": "Generate professional websites from a prompt with live frontend editing.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">WebSetu<span class="logo-accent">AI</span></a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#studio">Frontend Studio</a></li>
+        <li><a href="#builder">AI Builder </a></li>
+        <li><a href="#templates">Templates</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#waitlist" class="btn btn-small">Join waitlist</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <button class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">🌓</button>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero hero--ai">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="tag">AI-powered</div>
+          <h1>Build professional websites in minutes.</h1>
+          <p>Describe your idea. WebSetu AI generates structure, copy, and design. Edit the frontend live and export clean code.</p>
+          <div class="prompt">
+            <textarea id="promptInput" rows="3" placeholder="e.g., A premium consulting website with services, case studies, and a contact CTA"></textarea>
+            <div class="prompt__row">
+              <button id="generateBtn" class="btn">Generate website</button>
+              <span id="genStatus" class="muted"></span>
+            </div>
+          </div>
+          <div class="hero__badges">
+            <span>⚡ Instant preview</span>
+            <span>🎨 Brand-ready themes</span>
+            <span>🔌 Export HTML/CSS/JS</span>
+          </div>
+          <div class="trust">
+            <span class="muted">Trusted by creators at</span>
+            <div class="logos">
+              <span class="logo-pill">Nova</span>
+              <span class="logo-pill">Stackly</span>
+              <span class="logo-pill">Orion</span>
+              <span class="logo-pill">ZenTech</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="blob"></div>
+          <div class="grid-ornament"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats">
+      <div class="container grid grid-3">
+        <div class="stat">
+          <span class="stat__num" data-count="1200">0</span>
+          <span class="stat__label">projects generated</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="98">0</span>
+          <span class="stat__label">% customer satisfaction</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="3">0</span>
+          <span class="stat__label">minutes to first draft</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <div class="container">
+        <h2 class="section__title">How it works</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <h3>1. Prompt</h3>
+            <p>Share your site’s purpose, audience, and visual style. Add brand colors or assets.</p>
+          </article>
+          <article class="card">
+            <h3>2. Generate</h3>
+            <p>AI creates structure, copy, and component styles. Swap themes without losing content.</p>
+          </article>
+          <article class="card">
+            <h3>3. Refine & export</h3>
+            <p>Polish in the Frontend Studio and export production-ready HTML, CSS, and JS.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio" class="section section-alt">
+      <div class="container">
+        <div class="studio__head">
+          <h2 class="section__title">Frontend Studio</h2>
+          <p class="muted">Live code on the left, instant preview on the right. Switch styles in one click.</p>
+        </div>
+        <div class="studio">
+          <div class="studio__pane">
+            <div class="tabbar">
+              <button class="tab" data-tab="html" data-active="true">index.html</button>
+              <button class="tab" data-tab="css">styles.css</button>
+              <button class="tab" data-tab="js">script.js</button>
+              <div class="spacer"></div>
+              <button id="applyBtn" class="btn btn-small">Run ▶</button>
+              <button id="downloadBtn" class="btn btn-small btn-secondary">Download</button>
+            </div>
+            <textarea id="editor" spellcheck="false"></textarea>
+          </div>
+          <div class="studio__pane studio__preview">
+            <div class="demo__actions">
+              <button class="chip" data-style="clean" data-active="true">Clean</button>
+              <button class="chip" data-style="bold">Bold</button>
+              <button class="chip" data-style="minimal">Minimal</button>
+            </div>
+            <div class="preview">
+              <div class="loader" id="loader" hidden><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+              <iframe id="previewFrame" title="Live preview" sandbox="allow-scripts allow-same-origin"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="templates" class="section">
+      <div class="container">
+        <h2 class="section__title">Starter templates</h2>
+        <div class="grid grid-3 templates">
+          <article class="card template" data-template="portfolio">
+            <div class="template__thumb t1"></div>
+            <h3>Portfolio</h3>
+            <p>Case studies, skills, and contact form.</p>
+          </article>
+          <article class="card template" data-template="startup">
+            <div class="template__thumb t2"></div>
+            <h3>Startup</h3>
+            <p>Hero, features, testimonials, pricing.</p>
+          </article>
+          <article class="card template" data-template="restaurant">
+            <div class="template__thumb t3"></div>
+            <h3>Restaurant</h3>
+            <p>Menu, reservation CTA, and map.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2 class="section__title">Simple pricing</h2>
+        <div class="grid grid-3">
+          <article class="card price">
+            <h3>Free</h3>
+            <p class="muted">Great to try</p>
+            <ul class="list">
+              <li>3 generations/day</li>
+              <li>Basic templates</li>
+              <li>Export static files</li>
+            </ul>
+            <a href="#waitlist" class="btn btn-secondary">Get started</a>
+          </article>
+          <article class="card price price--pro">
+            <div class="tag">Popular</div>
+            <h3>Pro</h3>
+            <p class="muted">For creators</p>
+            <ul class="list">
+              <li>Unlimited generations</li>
+              <li>Brand themes + fonts</li>
+              <li>Custom components</li>
+            </ul>
+            <a href="#waitlist" class="btn">Upgrade</a>
+          </article>
+          <article class="card price">
+            <h3>Teams</h3>
+            <p class="muted">For startups</p>
+            <ul class="list">
+              <li>Collaboration</li>
+              <li>Version history</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#waitlist" class="btn btn-secondary">Contact sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <h2 class="section__title">FAQ</h2>
+        <div class="accordion" id="faqList">
+          <button class="accordion__item">
+            <span>Can I export the code?</span>
+            <span class="acc-icon">+</span>
+            <div class="accordion__content">Yes. Export clean HTML, CSS, and JS ready to host anywhere.</div>
+          </button>
+          <button class="accordion__item">
+            <span>Does it match my brand?</span>
+            <span class="acc-icon">+</span>
+            <div class="accordion__content">Use brand colors and fonts, or choose a theme and tweak.</div>
+          </button>
+          <button class="accordion__item">
+            <span>Do I own the result?</span>
+            <span class="acc-icon">+</span>
+            <div class="accordion__content">Yes. You fully own and can modify exported code.</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist" class="section">
+      <div class="container">
+        <h2 class="section__title">Join the waitlist</h2>
+        <form id="contactForm" class="form" novalidate>
+          <div class="form__row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+            <small class="error" id="nameError"></small>
+          </div>
+          <div class="form__row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <small class="error" id="emailError"></small>
+          </div>
+          <div class="form__row">
+            <label for="message">What would you build?</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your site" required></textarea>
+            <small class="error" id="messageError"></small>
+          </div>
+          <div class="form__actions">
+            <button type="submit" class="btn">Notify me</button>
+            <span id="formStatus" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a class="logo" href="#">WebSetu<span class="logo-accent">AI</span></a>
+        <p class="muted">Generate, refine, and ship professional websites with AI.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Product</h4>
+        <ul class="linklist">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#studio">Frontend Studio</a></li>
+          <li><a href="#templates">Templates</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul class="linklist">
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#waitlist">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <span>© <span id="year"></span> WebSetu AI</span>
+        <a href="#hero" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
